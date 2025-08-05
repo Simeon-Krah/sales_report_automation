@@ -1,4 +1,4 @@
-# 📊 Sales Report Automation Bot (UiPath)
+# 📊 Sales Report Automation (UiPath)
 
 A UiPath project that automates the creation of pivot tables and pie charts from Excel datasets.
 
@@ -11,11 +11,12 @@ A UiPath project that automates the creation of pivot tables and pie charts from
 ## 🛠️ Technologies
 UiPath Studio, Excel Activities, VBA (for charts)
 
-## 🚀 Getting Started
-1. Clone this repo
-2. Open `Main.xaml` in UiPath Studio
-3. Place your Excel file in the `/input` folder
-4. Run the bot and check `/output`
+## 🚀 How to Run
+
+1. Place all regional sales files into the `/Daily Reports` folder.
+2. Open `Main.xaml` in **UiPath Studio**.
+3. Run the automation.
+4. The combined report with pivot and pie chart will be generated in `/Sales Report`.
 
 ## 📈 Impact
 - Reduced manual reporting time by 90%
